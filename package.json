@@ -15,6 +15,10 @@
     "start": "vite preview",
     "test": "vitest"
   },
+  "allowScripts": {
+    "@parcel/watcher@2.5.1": true,
+    "@swc/core@1.16.30": true
+  },
   "dependencies": {
     "@reduxjs/toolkit": "^2.5.0",
     "@tailwindcss/vite": "^4.3.5",
