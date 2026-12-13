@@ -2,44 +2,39 @@
 
 ## [2.1.3](https://github.com/thangved/react-boilerplate/compare/v2.1.2...v2.1.3) (2026-12-13)
 
-
 ### Bug Fixes
 
-* **deps:** update dependency i18next to v27 ([fb85384](https://github.com/thangved/react-boilerplate/commit/fb85384328ba58697fbb3aad771a0733521ac600))
-* **deps:** update dependency react-i18next to v18 ([e0b3c0a](https://github.com/thangved/react-boilerplate/commit/e0b3c0a52faf92a3180fbac5736b470b72920276))
+- **deps:** update dependency i18next to v27 ([fb85384](https://github.com/thangved/react-boilerplate/commit/fb85384328ba58697fbb3aad771a0733521ac600))
+- **deps:** update dependency react-i18next to v18 ([e0b3c0a](https://github.com/thangved/react-boilerplate/commit/e0b3c0a52faf92a3180fbac5736b470b72920276))
 
 ## [2.1.2](https://github.com/thangved/react-boilerplate/compare/v2.1.1...v2.1.2) (2026-07-30)
 
-
 ### Bug Fixes
 
-* **deps:** update dependency react-i18next to v17 ([7e69e22](https://github.com/thangved/react-boilerplate/commit/7e69e2291983b129f8281aa1a04a773f38ce6d8f))
-* **deps:** update dependency react-i18next to v17 ([7ccee4a](https://github.com/thangved/react-boilerplate/commit/7ccee4af101b19e25ec56cafd1b52228003c6e59))
-* **deps:** update dependency sharp to ^0.35.0 ([63b6b1a](https://github.com/thangved/react-boilerplate/commit/63b6b1a2c8650778a41cd6265616377ff574b5a0))
-* **deps:** update dependency sharp to ^0.35.0 ([2713af7](https://github.com/thangved/react-boilerplate/commit/2713af73476d908a251a4163df6f0b3f025257b8))
+- **deps:** update dependency react-i18next to v17 ([7e69e22](https://github.com/thangved/react-boilerplate/commit/7e69e2291983b129f8281aa1a04a773f38ce6d8f))
+- **deps:** update dependency react-i18next to v17 ([7ccee4a](https://github.com/thangved/react-boilerplate/commit/7ccee4af101b19e25ec56cafd1b52228003c6e59))
+- **deps:** update dependency sharp to ^0.35.0 ([63b6b1a](https://github.com/thangved/react-boilerplate/commit/63b6b1a2c8650778a41cd6265616377ff574b5a0))
+- **deps:** update dependency sharp to ^0.35.0 ([2713af7](https://github.com/thangved/react-boilerplate/commit/2713af73476d908a251a4163df6f0b3f025257b8))
 
 ## [2.1.1](https://github.com/thangved/react-boilerplate/compare/v2.1.0...v2.1.1) (2026-07-30)
 
-
 ### Bug Fixes
 
-* **deps:** update dependency sharp to ^0.35.0 ([e74e30b](https://github.com/thangved/react-boilerplate/commit/e74e30b284b4f9c5bf4584a4db7139635a7444d3))
+- **deps:** update dependency sharp to ^0.35.0 ([e74e30b](https://github.com/thangved/react-boilerplate/commit/e74e30b284b4f9c5bf4584a4db7139635a7444d3))
 
 ## [2.1.0](https://github.com/thangved/react-boilerplate/compare/v2.0.5...v2.1.0) (2025-10-14)
 
-
 ### Features
 
-* add tailwindcss ([aa0318a](https://github.com/thangved/react-boilerplate/commit/aa0318a8a504f3025aa6dd7d11e9fa9f198376b3))
-
+- add tailwindcss ([aa0318a](https://github.com/thangved/react-boilerplate/commit/aa0318a8a504f3025aa6dd7d11e9fa9f198376b3))
 
 ### Bug Fixes
 
-* **deps:** fix i18next package ([0dd8f4f](https://github.com/thangved/react-boilerplate/commit/0dd8f4f5f3fa7b846a821ac31195279aba029bc7))
-* **deps:** update dependency sharp to ^0.34.0 ([4969a6c](https://github.com/thangved/react-boilerplate/commit/4969a6c18043716efc48cb38b30dbadd66ffa790))
-* **deps:** update dependency sharp to ^0.34.0 ([c07389e](https://github.com/thangved/react-boilerplate/commit/c07389e9cf2e17ef4f57ea157ed5f29f25fe5f62))
-* **deps:** update dependency svgo to v4 ([6318c45](https://github.com/thangved/react-boilerplate/commit/6318c458d8254a9da0a0b5b4b91ac4207cf88dcf))
-* **deps:** update dependency svgo to v4 ([1987876](https://github.com/thangved/react-boilerplate/commit/1987876c76b07d84c1b23e643e04a4279d6f5821))
+- **deps:** fix i18next package ([0dd8f4f](https://github.com/thangved/react-boilerplate/commit/0dd8f4f5f3fa7b846a821ac31195279aba029bc7))
+- **deps:** update dependency sharp to ^0.34.0 ([4969a6c](https://github.com/thangved/react-boilerplate/commit/4969a6c18043716efc48cb38b30dbadd66ffa790))
+- **deps:** update dependency sharp to ^0.34.0 ([c07389e](https://github.com/thangved/react-boilerplate/commit/c07389e9cf2e17ef4f57ea157ed5f29f25fe5f62))
+- **deps:** update dependency svgo to v4 ([6318c45](https://github.com/thangved/react-boilerplate/commit/6318c458d8254a9da0a0b5b4b91ac4207cf88dcf))
+- **deps:** update dependency svgo to v4 ([1987876](https://github.com/thangved/react-boilerplate/commit/1987876c76b07d84c1b23e643e04a4279d6f5821))
 
 ## [2.0.5](https://github.com/thangved/react-boilerplate/compare/v2.0.4...v2.0.5) (2025-02-10)
 

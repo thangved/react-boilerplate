@@ -1,6 +1,10 @@
 import { Base, BaseInput, BaseUpdate } from "@/types/base";
 import { BaseService } from "./base.service";
 
+// The response interceptor in BaseService returns `res.data`, so the runtime value is already
+// the payload. Axios' typings can't resolve that against a generic `T`, hence this cast.
+const unwrap = <R>(request: Promise<unknown>) => request as Promise<R>;
+
 /**
  * Service class for CRUD operations
  * - POST: Create
@@ -16,7 +20,7 @@ export class CrudService<T extends Base = Base> extends BaseService {
    * @returns Created data
    */
   create(data: BaseInput<T>): Promise<T> {
-    return this.client.post("", data);
+    return unwrap<T>(this.client.post("", data));
   }
 
   /**
@@ -24,7 +28,7 @@ export class CrudService<T extends Base = Base> extends BaseService {
    * @returns All data
    */
   getAll(): Promise<T[]> {
-    return this.client.get("");
+    return unwrap<T[]>(this.client.get(""));
   }
 
   /**
@@ -33,7 +37,7 @@ export class CrudService<T extends Base = Base> extends BaseService {
    * @returns Data with the given ID
    */
   get(id: string): Promise<T> {
-    return this.client.get(id);
+    return unwrap<T>(this.client.get(id));
   }
 
   /**
@@ -43,7 +47,7 @@ export class CrudService<T extends Base = Base> extends BaseService {
    * @returns Updated data
    */
   update(id: string, data: BaseUpdate<T>): Promise<T> {
-    return this.client.put(id, data);
+    return unwrap<T>(this.client.put(id, data));
   }
 
   /**
@@ -51,6 +55,6 @@ export class CrudService<T extends Base = Base> extends BaseService {
    * @param id ID of the data to be deleted
    */
   delete(id: string): Promise<void> {
-    return this.client.delete(id);
+    return unwrap<void>(this.client.delete(id));
   }
 }
