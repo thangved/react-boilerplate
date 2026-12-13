@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.3](https://github.com/thangved/react-boilerplate/compare/v2.1.2...v2.1.3) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update dependency i18next to v27 ([fb85384](https://github.com/thangved/react-boilerplate/commit/fb85384328ba58697fbb3aad771a0733521ac600))
+* **deps:** update dependency react-i18next to v18 ([e0b3c0a](https://github.com/thangved/react-boilerplate/commit/e0b3c0a52faf92a3180fbac5736b470b72920276))
+
 ## [2.1.2](https://github.com/thangved/react-boilerplate/compare/v2.1.1...v2.1.2) (2026-07-30)
 
 
