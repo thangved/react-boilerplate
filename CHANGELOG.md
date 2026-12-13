@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.1.4](https://github.com/thangved/react-boilerplate/compare/v2.1.3...v2.1.4) (2026-12-13)
+
+
+### Bug Fixes
+
+* **build:** drop deprecated baseUrl and use relative paths for ts6 ([8ddca20](https://github.com/thangved/react-boilerplate/commit/8ddca20c7d0705daac4d717dcdf7f908adc1437d))
+* restore eslint and prettier tooling ([d68c8eb](https://github.com/thangved/react-boilerplate/commit/d68c8eb039711aaedf5e6839c7a780df9688616a))
+
 ## [2.1.3](https://github.com/thangved/react-boilerplate/compare/v2.1.2...v2.1.3) (2026-12-13)
 
 ### Bug Fixes
