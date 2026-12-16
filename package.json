@@ -18,6 +18,7 @@
   "allowScripts": {
     "@parcel/watcher@2.5.1": true,
     "@swc/core@1.16.30": true,
+    "esbuild@0.28.2": true,
     "fsevents@2.3.3": false
   },
   "dependencies": {
